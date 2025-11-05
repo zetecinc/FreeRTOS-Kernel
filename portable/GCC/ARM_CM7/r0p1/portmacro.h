@@ -77,6 +77,7 @@ typedef unsigned long    UBaseType_t;
 /* Architecture specifics. */
 #define portSTACK_GROWTH      ( -1 )
 #define portTICK_PERIOD_MS    ( ( TickType_t ) 1000 / configTICK_RATE_HZ )
+#define portTICK_PERIOD_US    ( 1000000UL / (uint32_t) configTICK_RATE_HZ )    // markh added 9/5/25
 #define portBYTE_ALIGNMENT    8
 #define portDONT_DISCARD      __attribute__( ( used ) )
 /*-----------------------------------------------------------*/
